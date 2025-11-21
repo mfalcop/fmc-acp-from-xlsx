@@ -1,0 +1,15 @@
+[project]
+name = "fmc-acp"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.14"
+dependencies = [
+    "firerest>=1.2.3",
+    "loguru>=0.7.3",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "pandas-stubs==2.3.2.250926",
+    "pylint>=4.0.3",
+    "requests>=2.32.5",
+    "tqdm>=4.67.1",
+]
